@@ -6,8 +6,6 @@ A sophisticated multi-agent trading system built on the Model Context Protocol (
 
 This project implements a distributed trading floor architecture where specialized AI agents collaborate to analyze markets, execute trades, and manage portfolios. The system leverages MCP servers for data integration, SQLite for state persistence, and provides comprehensive monitoring through interactive dashboards.
 
-**Project Timeline:** November 2024 - January 2025
-
 ## Features
 
 ### Multi-Agent Architecture
@@ -96,33 +94,6 @@ This project implements a distributed trading floor architecture where specializ
 - **Plotly**: Data visualization
 - **Pushover**: Mobile notification service
 
-## Benefits
 
-- **Autonomous Trading**: AI-driven decision making with human oversight
-- **Real-time Insights**: Live market data and research integration
-- **Full Auditability**: Complete trace-ID based transaction logs
-- **Resilient Architecture**: Fallback mechanisms for data fetching
-- **Interactive Monitoring**: Visual dashboards with mobile alerts
-- **Scalable Design**: MCP protocol enables easy agent expansion
 
-## Use Cases
 
-- Algorithmic trading strategy development
-- Market research automation
-- Portfolio management and rebalancing
-- Trading system backtesting
-- Real-time market monitoring
-- Compliance and audit trail generation
-
-## Future Enhancements
-
-- Additional specialized agents (Risk Manager, Compliance Officer)
-- Machine learning model integration for predictive analytics
-- Multi-exchange support
-- Advanced order types (stop-loss, trailing stops)
-- Backtesting framework with historical data
-- WebSocket support for real-time streaming data
-
----
-
-*Built with the Model Context Protocol for extensible, maintainable agent systems.*
